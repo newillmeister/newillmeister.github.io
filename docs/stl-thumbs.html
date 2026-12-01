@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STL Thumbs</title>
+<meta name="description" content="STL Thumbs for Mac: see every 3D-printing model in a folder at a glance, choose each thumbnail's view, and export a PDF catalog.">
+<link rel="preload" href="fonts/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="assets/stl-thumbs-icon.png">
+</head>
+<body class="stl-page">
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><span class="logo-mark"></span>Newillmeister</a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-links">
+      <a href="stl-thumbs.html"><img src="assets/stl-thumbs-icon.png" alt="">STL Thumbs</a>
+      <a href="due-too.html"><img class="due-icon" src="assets/due-too-icon.png" alt="">Due Too</a>
+      <a href="index.html#about">About</a>
+      <a class="btn small" href="#download">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero stl">
+    <span class="blob" style="width:600px;height:600px;background:#ffd27a;top:-260px;left:-160px;opacity:.8"></span>
+    <span class="blob" style="width:520px;height:520px;background:#4f8ff7;top:180px;right:-220px;opacity:.45"></span>
+    <div class="wrap inner">
+      <img class="card-icon" src="assets/stl-thumbs-icon.png" alt="STL Thumbs app icon">
+      <h1>STL Thumbs</h1>
+      <p class="tagline">Browse. Preview. Catalog.</p>
+      <p class="desc">Every 3D-printing model in a folder, shown as a real thumbnail. Pick the perfect angle, stamp Finder icons, and print a catalog of the whole collection.</p>
+      <div class="ctas">
+        <a class="btn on-color" href="#download">Download for Mac <span class="arrow">→</span></a>
+        <a class="btn ghost" href="#features">See Features</a>
+      </div>
+      <p class="meta">Requires macOS 26 or later</p>
+    </div>
+    <div class="shot"><img src="assets/main-window.png" alt="STL Thumbs main window with a grid of model thumbnails"></div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Features</div>
+        <h2>Your print library, finally visible.</h2>
+        <p>Stop opening files one by one to figure out which “bracket_v3_final.stl” is which.</p>
+      </div>
+      <div class="features">
+        <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div><h3>Thumbnail grid</h3><p>Open a folder (or drop one on the window) and every STL and OBJ appears, upright and framed like your slicer shows it.</p></div>
+        <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg></div><h3>Choose the view</h3><p>Rotate, zoom and pan, or pick Front, Top, Left and more. Save it and that exact view becomes the thumbnail.</p></div>
+        <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Finder icons</h3><p>Stamp each thumbnail onto its file as a custom Finder icon. Model data and modified dates stay untouched.</p></div>
+        <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h5"/></svg></div><h3>PDF contact sheets</h3><p>A printable catalog with name, size, dimensions and triangle count. Letter or A4, 3–6 columns, grouped by subfolder.</p></div>
+        <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="m3 7 9 5 9-5M12 12v10"/></svg></div><h3>STL &amp; OBJ</h3><p>Binary and ASCII STL, plus Wavefront OBJ with its own material colours and textures.</p></div>
+        <div class="feature reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m4 17 6-6-6-6M12 19h8"/></svg></div><h3>Command line</h3><p>Render thumbnails, set icons, apply views or build a contact sheet from Terminal or your own scripts.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="wrap">
+      <div class="split reveal">
+        <div class="split-copy">
+          <div class="eyebrow">View editor</div>
+          <h2>Every model, from its best side.</h2>
+          <p>Double-click any thumbnail to open the view editor. Drag to turn the model, pinch to zoom, or tap a preset, then press ⌘S.</p>
+          <ul><li>Presets that zoom to fit</li><li>Step through models with ⌘[ and ⌘]</li><li>Saved views travel with the file when you copy it</li></ul>
+        </div>
+        <div class="split-media tall"><img src="assets/view-editor.png" alt="The STL Thumbs view editor"></div>
+      </div>
+      <div class="split flip reveal">
+        <div class="split-copy">
+          <div class="eyebrow">Contact sheets</div>
+          <h2>Your whole collection, on paper.</h2>
+          <p>Export a PDF catalog of everything in view. Hand it to a club, pin it above the printer, or keep it for your records.</p>
+          <ul><li>Dimensions in millimetres or inches</li><li>Grouped by subfolder</li><li>Saved right next to your models</li></ul>
+        </div>
+        <div class="split-media tall"><img src="assets/contact-sheet.png" alt="A PDF contact sheet made by STL Thumbs"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="help">
+    <div class="wrap split reveal">
+      <div class="split-copy">
+        <div class="eyebrow">For power users</div>
+        <h2>Scriptable, too.</h2>
+        <p>Everything the toolbar does is available from Terminal, so you can keep a whole library up to date automatically.</p>
+        <p>The full manual is built in. Choose <b>Help ▸ STL Thumbs Help</b> or press ⌘?.</p>
+      </div>
+      <pre class="code"><span class="c"># Render one thumbnail</span>
+STLThumbs --render model.stl out.png 512
+
+<span class="c"># Stamp Finder icons on a folder</span>
+STLThumbs --set-icons ~/3D-Prints
+
+<span class="c"># Four-column PDF catalog</span>
+STLThumbs --contact-sheet ~/3D-Prints out.pdf 4
+
+<span class="c"># Use the Top view for a folder</span>
+STLThumbs --set-view Top ~/3D-Prints/bases</pre>
+    </div>
+  </section>
+
+  <section class="cta-band section soft" id="download">
+    <div class="wrap reveal">
+      <img class="card-icon" src="assets/stl-thumbs-icon.png" alt="">
+      <h2>See your models, not file names.</h2>
+      <p>STL Thumbs for macOS 26 and later.</p>
+      <a class="btn" href="#">Download for Mac <span class="arrow">→</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html"><span class="logo-mark"></span>Newillmeister</a>
+        <p class="about">Small, focused apps for Mac and iPhone.</p>
+      </div>
+      <div><h4>Apps</h4><ul><li><a href="stl-thumbs.html">STL Thumbs</a></li><li><a href="due-too.html">Due Too</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="stl-thumbs.html#help">STL Thumbs Help</a></li><li><a href="due-too.html#faq">Due Too FAQ</a></li><li><a href="mailto:support@example.com">Contact Support</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="index.html#about">About</a></li><li><a href="privacy.html">Privacy</a></li></ul></div>
+    </div>
+    <div class="legal"><span>Copyright © <span data-year>2026</span> Newillmeister. All rights reserved.</span><span><a href="#">Terms</a><a href="privacy.html">Privacy</a></span></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
